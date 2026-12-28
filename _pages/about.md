@@ -1,5 +1,5 @@
 ---
-layout: About
+layout: about
 title: About
 permalink: /
 subtitle: CHU de Québec - Université Laval, Québec, QC, Canada
