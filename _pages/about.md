@@ -27,7 +27,9 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-The Levesque laboratory develops precision genome engineering technologies and approaches for functional genomics and for gene therapy of rare genetic disorders and cancer. Our interests span CRISPR-based technologies, prime editing and prime assembly, protein engineering, RNA therapeutics, disease modeling, hematology, and oncology, with a particular focus on therapeutic genome editing of hematopoietic stem and progenitor cells for severe inherited blood disorders or T cell engineering for cancer immunotherapy.
+The Levesque laboratory develops precision genome engineering technologies and approaches for functional genomics and for gene therapy of rare genetic disorders and cancer. Our interests span CRISPR-based technologies, prime editing and prime assembly, protein engineering, RNA therapeutics, disease modeling, hematology, and oncology, with a particular focus on therapeutic genome editing of hematopoietic stem and progenitor cells for severe inherited blood disorders, and on T cell engineering for cancer immunotherapy.
+
+Contact: sebastien.levesque@crchudequebec.ulaval.ca
 
 <div class="row justify-content-center">
     <div class="col-sm-6 mt-4">
