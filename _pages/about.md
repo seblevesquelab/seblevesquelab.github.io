@@ -9,7 +9,6 @@ profile:
   image: prof_pic.jpg
   image_circular: false # crops the image to make it circular
   more_info: >
-    <p>CHUL</p>
     <p>2705, Boulevard Laurier</p>
     <p>Québec, QC, Canada G1V 4G2</p>
 
