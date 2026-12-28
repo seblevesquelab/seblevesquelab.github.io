@@ -1,8 +1,8 @@
 ---
 layout: post
-date: 2015-10-22 15:59:00-0400
+date: 2026-04-17
 inline: true
 related_posts: false
 ---
 
-A simple inline announcement.
+The Levesque Laboratory is now open at the CHU de Québec Research Center - Université Laval!
