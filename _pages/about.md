@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: <a href='#'>Affiliations</a>. Address. Contacts. Motto. Etc.
+subtitle: CHU de Québec - Université Laval, Québec, QC, Canada
 
 profile:
   align: right
