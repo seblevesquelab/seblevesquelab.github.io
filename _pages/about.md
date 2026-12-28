@@ -28,3 +28,9 @@ latest_posts:
 ---
 
 The Levesque laboratory develops precision genome engineering technologies and approaches for functional genomics and for gene therapy of rare genetic disorders and cancer. Our interests span CRISPR-based technologies, prime editing and prime assembly, protein engineering, RNA therapeutics, disease modeling, oncology, hematology, gene and cell therapy, and therapeutic genome editing, with a particular focus on unmet clinical needs in pediatric patients with severe blood disorders.
+
+<div class="row justify-content-center">
+    <div class="col-sm-6 mt-4">
+        {% include figure.liquid path="assets/img/Levesque_Lab_Logo_v19_crop.png" class="img-fluid" %}
+    </div>
+</div>
