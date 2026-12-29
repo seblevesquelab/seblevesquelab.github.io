@@ -1,8 +1,8 @@
 ---
 layout: page
-title: Projects
+title: Research Program
 permalink: /projects/
-description: A growing collection of your cool projects.
+description: Overview of the Levesque genome editing lab research program
 nav: true
 nav_order: 3
 horizontal: false
