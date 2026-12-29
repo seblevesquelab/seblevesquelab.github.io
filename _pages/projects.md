@@ -2,7 +2,7 @@
 layout: page
 title: Research Program
 permalink: /projects/
-description: Overview of the Levesque genome editing lab research program
+description: Overview of the Levesque lab research program
 nav: true
 nav_order: 3
 horizontal: false
