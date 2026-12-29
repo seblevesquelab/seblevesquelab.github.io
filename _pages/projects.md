@@ -7,7 +7,7 @@ nav: true
 nav_order: 3
 horizontal: false
 ---
-Our research program spans three connected directions, from the technologies themselves through to their therapeutic application.
+Our research program spans three main pillars, from technology development to gene and cell therapy applications.
 
 {% include figure.liquid path="assets/img/Graphical_Program_v10.png" class="img-fluid rounded z-depth-1" %}
 <div class="caption">Overview of the research program.</div>
