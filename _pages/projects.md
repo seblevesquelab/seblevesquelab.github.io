@@ -72,10 +72,10 @@ Our research program spans three main pillars, from technology development to ge
 
 We gratefully acknowledge the support of our funding agencies.
 
-<div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:center; gap:2.5rem; background:#ffffff; padding:1.75rem 2rem; border-radius:8px; margin-top:1.5rem;">
-  <img src="/assets/img/Fondation_CHUQ.png" alt="Fondation du CHU de Québec" style="height:58px; width:auto; max-width:190px; object-fit:contain;">
-  <img src="/assets/img/CRS.png" alt="Cancer Research Society" style="height:58px; width:auto; max-width:190px; object-fit:contain;">
-  <img src="/assets/img/PRF.webp" alt="Fondation de la recherche pédiatrique" style="height:58px; width:auto; max-width:190px; object-fit:contain;">
-  <img src="/assets/img/NSERC.svg" alt="Natural Sciences and Engineering Research Council of Canada" style="height:58px; width:auto; max-width:190px; object-fit:contain;">
-  <img src="/assets/img/SickKids.png" alt="SickKids Foundation" style="height:58px; width:auto; max-width:190px; object-fit:contain;">
+<div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:center; gap:3rem; background:#ffffff; padding:2.25rem 2.5rem; border-radius:8px; margin-top:1.5rem;">
+  <img src="/assets/img/Fondation_CHUQ.png" alt="Fondation du CHU de Québec" style="height:80px; width:auto; max-width:260px; object-fit:contain;">
+  <img src="/assets/img/CRS.png" alt="Cancer Research Society" style="height:80px; width:auto; max-width:260px; object-fit:contain;">
+  <img src="/assets/img/PRF.webp" alt="Fondation de la recherche pédiatrique" style="height:80px; width:auto; max-width:260px; object-fit:contain;">
+  <img src="/assets/img/NSERC.svg" alt="Natural Sciences and Engineering Research Council of Canada" style="height:80px; width:auto; max-width:260px; object-fit:contain;">
+  <img src="/assets/img/SickKids.png" alt="SickKids Foundation" style="height:80px; width:auto; max-width:260px; object-fit:contain;">
 </div>
