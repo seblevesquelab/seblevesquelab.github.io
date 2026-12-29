@@ -5,10 +5,12 @@ permalink: /projects/
 description: A growing collection of your cool projects.
 nav: true
 nav_order: 3
-display_categories: [work, fun]
 horizontal: false
 ---
+Our research program spans three connected directions, from the technologies themselves through to their therapeutic application.
 
+{% include figure.liquid path="assets/img/Graphical_Program_v10.png" class="img-fluid rounded z-depth-1" %}
+<div class="caption">Overview of the research program.</div>
 <!-- pages/projects.md -->
 <div class="projects">
 {% if site.enable_project_categories and page.display_categories %}
