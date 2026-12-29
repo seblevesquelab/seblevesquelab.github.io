@@ -8,7 +8,7 @@ nav_order: 3
 horizontal: false
 ---
 <div style="text-align:center; margin:0 0 2rem;">
-  <img src="/assets/img/lab_logo_dark.svg" alt="Levesque Genome Editing Lab" style="max-width:420px; width:100%; height:auto;">
+  <img src="/assets/img/lab_logo.svg" alt="Levesque Genome Editing Lab" style="max-width:420px; width:100%; height:auto;">
 </div>
 Our research program spans three main pillars, from technology development to gene and cell therapy applications.
 
