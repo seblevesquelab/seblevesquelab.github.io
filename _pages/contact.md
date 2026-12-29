@@ -31,5 +31,5 @@ nav_order: 8
 
 Inquiries from highly motivated applicants interested in an internship, MSc, PhD, or postdoctoral fellowship in genome editing are always welcome. Please send a CV, academic transcripts, and a cover letter highlighting your research experience and interests to [sebastien.levesque@crchudequebec.ulaval.ca](mailto:sebastien.levesque@crchudequebec.ulaval.ca). Please note that only candidates selected for an interview will be contacted.
 
-{% include figure.liquid path="assets/img/quebec_city.jpg" class="img-fluid rounded z-depth-1" %}
+{% include figure.liquid path="assets/img/Quebec_City_Pixabay.jpg" class="img-fluid rounded z-depth-1" %}
 <div class="caption">Québec City and the Château Frontenac, seen from the St. Lawrence.</div>
